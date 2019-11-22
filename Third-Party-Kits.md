@@ -2,7 +2,7 @@ Since we launched JetBot, several third party kits using Jetson Nano have emerge
 
 > Please note, we do not officially maintain these kits in this GitHub project.  Please refer to the vendor's documentation.
 
-### Kits
+### JetBot Kits
 
 > Please note, cost and availability may vary.  Please refer to the vendor URL.
 
