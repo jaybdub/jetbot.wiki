@@ -98,7 +98,7 @@ In this example we'll have JetBot follow an object using a pre-trained model cap
     | JetBot SD Card Version | Model |
     |----------------|-------|
     | v0.3           | [ssd_mobilenet_v2_coco.engine](https://drive.google.com/open?id=1RnNBHPDphIOWwHCSfeMCWQ7XN3w3tKFD) |
-    | v0.4           | [ssd_mobilenet_v2_coco_JP43.engine](https://drive.google.com/open?id=1KjlDMRD8uhgQmQK-nC2CZGHFTbq4qQQH) |
+    | v0.4           | [ssd_mobilenet_v2_coco.engine](https://drive.google.com/open?id=1KjlDMRD8uhgQmQK-nC2CZGHFTbq4qQQH) |
 2. Connect to your robot by navigating to ``http://<jetbot_ip_address>:8888``
 
 3. Shutdown all other running notebooks by selecting ``Kernel`` -> ``Shutdown All Kernels...``
